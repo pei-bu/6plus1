@@ -1,0 +1,2207 @@
+{
+  "source": "seed",
+  "fetchedAt": "2026-12-30T06:29:22.938Z",
+  "note": "来自中国福彩网公开开奖接口的快照，仅作网络异常时的兜底展示；联网时会自动更新。",
+  "draws": [
+    {
+      "issue": "2026150",
+      "drawDate": "2026-12-29",
+      "reds": [
+        5,
+        7,
+        15,
+        18,
+        27,
+        32
+      ],
+      "blue": 3,
+      "sales": 386158838,
+      "pool": 1398837652,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 7,
+          "amount": 7791586
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 242,
+          "amount": 100935
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1945,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 96836,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1713043,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 9835933,
+          "amount": 5
+        }
+      ],
+      "content": "山西1注，上海1注，江苏1注，浙江1注，福建1注，广东1注，云南1注，共7注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/12/29/678057.shtml"
+    },
+    {
+      "issue": "2026149",
+      "drawDate": "2026-12-27",
+      "reds": [
+        2,
+        6,
+        17,
+        19,
+        24,
+        27
+      ],
+      "blue": 12,
+      "sales": 415619752,
+      "pool": 1380099608,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 10,
+          "amount": 7543526
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 123,
+          "amount": 258488
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1317,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 71644,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1449369,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 8740775,
+          "amount": 5
+        }
+      ],
+      "content": "北京2注，辽宁1注，浙江2注，福建1注，湖北1注，湖南1注，广东2注，共10注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/12/27/677843.shtml"
+    },
+    {
+      "issue": "2026148",
+      "drawDate": "2026-12-24",
+      "reds": [
+        4,
+        13,
+        19,
+        22,
+        23,
+        29
+      ],
+      "blue": 13,
+      "sales": 393009186,
+      "pool": 1360152636,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 8,
+          "amount": 7678942
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 114,
+          "amount": 234994
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1630,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 78827,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1452292,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 10047696,
+          "amount": 5
+        }
+      ],
+      "content": "河北1注，辽宁1注，浙江2注，福建1注，广西1注，陕西1注，甘肃1注，共8注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/12/24/677624.shtml"
+    },
+    {
+      "issue": "2026147",
+      "drawDate": "2026-12-22",
+      "reds": [
+        9,
+        10,
+        17,
+        19,
+        29,
+        33
+      ],
+      "blue": 12,
+      "sales": 388564464,
+      "pool": 1341215901,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 10,
+          "amount": 6977421
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 212,
+          "amount": 116593
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1586,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 76951,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1435131,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 11405200,
+          "amount": 5
+        }
+      ],
+      "content": "辽宁1注，黑龙江1注，浙江1注，安徽1注，山东2注，湖南2注，贵州1注，新疆1注，共10注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/12/22/677310.shtml"
+    },
+    {
+      "issue": "2026146",
+      "drawDate": "2026-12-20",
+      "reds": [
+        2,
+        11,
+        13,
+        15,
+        25,
+        31
+      ],
+      "blue": 14,
+      "sales": 409698840,
+      "pool": 1336836809,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 5,
+          "amount": 10000000
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 123,
+          "amount": 280519
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 939,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 57927,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1241623,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 7183619,
+          "amount": 5
+        }
+      ],
+      "content": "河南1注，四川1注，贵州3注，共5注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/12/20/676996.shtml"
+    },
+    {
+      "issue": "2026145",
+      "drawDate": "2026-12-17",
+      "reds": [
+        4,
+        9,
+        10,
+        14,
+        22,
+        32
+      ],
+      "blue": 10,
+      "sales": 402824472,
+      "pool": 1283325030,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 90,
+          "amount": 1111111
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 467,
+          "amount": 47911
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 3387,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 127253,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 2074304,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 10306103,
+          "amount": 5
+        }
+      ],
+      "content": "北京2注，河北1注，福建80注，江西1注，河南2注，湖北1注，贵州1注，深圳2注，共90注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/12/17/676777.shtml"
+    },
+    {
+      "issue": "2026144",
+      "drawDate": "2026-12-15",
+      "reds": [
+        10,
+        13,
+        27,
+        30,
+        31,
+        32
+      ],
+      "blue": 8,
+      "sales": 392317168,
+      "pool": 1316200893,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 3,
+          "amount": 10000000
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 60,
+          "amount": 452034
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 881,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 54364,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1137827,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 11770609,
+          "amount": 5
+        }
+      ],
+      "content": "重庆2注，广东1注，共3注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/12/15/676363.shtml"
+    },
+    {
+      "issue": "2026143",
+      "drawDate": "2026-12-13",
+      "reds": [
+        7,
+        15,
+        17,
+        21,
+        27,
+        30
+      ],
+      "blue": 14,
+      "sales": 420943814,
+      "pool": 1264834671,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 7,
+          "amount": 8309356
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 140,
+          "amount": 206834
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1512,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 78426,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1481907,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 11078945,
+          "amount": 5
+        }
+      ],
+      "content": "辽宁3注，浙江1注，安徽1注，山东1注，深圳1注，共7注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/12/13/676149.shtml"
+    },
+    {
+      "issue": "2026142",
+      "drawDate": "2026-12-10",
+      "reds": [
+        1,
+        3,
+        5,
+        15,
+        21,
+        22
+      ],
+      "blue": 8,
+      "sales": 400318746,
+      "pool": 1236129561,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 4,
+          "amount": 9162729
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 85,
+          "amount": 244866
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1726,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 79372,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1448175,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 15473491,
+          "amount": 5
+        }
+      ],
+      "content": "辽宁2注，福建1注，山东1注，共4注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/12/10/675930.shtml"
+    },
+    {
+      "issue": "2026141",
+      "drawDate": "2026-12-08",
+      "reds": [
+        10,
+        15,
+        20,
+        28,
+        32,
+        33
+      ],
+      "blue": 1,
+      "sales": 392542264,
+      "pool": 1210339542,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 7,
+          "amount": 7216015
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 76,
+          "amount": 255133
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1633,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 80338,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1450023,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 15863665,
+          "amount": 5
+        }
+      ],
+      "content": "江苏1注，浙江3注，贵州1注，云南1注，甘肃1注，共7注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/12/08/675616.shtml"
+    },
+    {
+      "issue": "2026140",
+      "drawDate": "2026-12-06",
+      "reds": [
+        1,
+        6,
+        7,
+        10,
+        12,
+        18
+      ],
+      "blue": 2,
+      "sales": 433581256,
+      "pool": 1202681238,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 7,
+          "amount": 8279442
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 162,
+          "amount": 177130
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1820,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 95062,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1654006,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 11332374,
+          "amount": 5
+        }
+      ],
+      "content": "天津1注，山东2注，河南1注，广西1注，四川1注，贵州1注，共7注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/12/06/675402.shtml"
+    },
+    {
+      "issue": "2026139",
+      "drawDate": "2026-12-03",
+      "reds": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": 3,
+      "sales": 416088038,
+      "pool": 1174551972,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 15,
+          "amount": 6003455
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 361,
+          "amount": 52118
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 3484,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 137625,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 2003855,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 14121679,
+          "amount": 5
+        }
+      ],
+      "content": "北京1注，河北1注，上海1注，安徽3注，湖北1注，湖南1注，广东6注，陕西1注，共15注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/12/03/675283.shtml"
+    },
+    {
+      "issue": "2026138",
+      "drawDate": "2026-12-01",
+      "reds": [
+        2,
+        14,
+        19,
+        21,
+        24,
+        27
+      ],
+      "blue": 10,
+      "sales": 415603464,
+      "pool": 1208159416,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 3,
+          "amount": 10000000
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 78,
+          "amount": 324314
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1508,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 71069,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1342359,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 14059625,
+          "amount": 5
+        }
+      ],
+      "content": "江苏1注，江西1注，四川1注，共3注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/12/01/674969.shtml"
+    },
+    {
+      "issue": "2026137",
+      "drawDate": "2026-11-29",
+      "reds": [
+        2,
+        7,
+        9,
+        12,
+        18,
+        29
+      ],
+      "blue": 12,
+      "sales": 450203166,
+      "pool": 1162269780,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 12,
+          "amount": 6755991
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 369,
+          "amount": 71381
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 2966,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 120952,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 2053354,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 12323624,
+          "amount": 5
+        }
+      ],
+      "content": "安徽2注，山东2注，广东2注，陕西2注，新疆2注，深圳2注，共12注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/11/29/674755.shtml"
+    },
+    {
+      "issue": "2026136",
+      "drawDate": "2026-11-26",
+      "reds": [
+        9,
+        11,
+        22,
+        27,
+        30,
+        33
+      ],
+      "blue": 5,
+      "sales": 417083012,
+      "pool": 1164322060,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 7,
+          "amount": 7654058
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 138,
+          "amount": 168282
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1990,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 100271,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1728091,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 13634704,
+          "amount": 5
+        }
+      ],
+      "content": "北京1注，江苏1注，浙江1注，云南3注，陕西1注，共7注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/11/26/674636.shtml"
+    },
+    {
+      "issue": "2026135",
+      "drawDate": "2026-11-24",
+      "reds": [
+        2,
+        10,
+        16,
+        22,
+        26,
+        30
+      ],
+      "blue": 8,
+      "sales": 409302648,
+      "pool": 1148231435,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 13,
+          "amount": 6629354
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 188,
+          "amount": 140835
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1708,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 86454,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1563874,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 11319347,
+          "amount": 5
+        }
+      ],
+      "content": "山西1注，吉林1注，浙江2注，安徽2注，山东2注，湖南1注，广东2注，陕西2注，共13注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/11/24/674422.shtml"
+    },
+    {
+      "issue": "2026134",
+      "drawDate": "2026-11-22",
+      "reds": [
+        4,
+        5,
+        10,
+        17,
+        21,
+        32
+      ],
+      "blue": 8,
+      "sales": 435713586,
+      "pool": 1154982023,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 13,
+          "amount": 6115183
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 177,
+          "amount": 102382
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 2583,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 108192,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1815077,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 18694906,
+          "amount": 5
+        }
+      ],
+      "content": "江苏1注，福建1注，广东1注，四川1注，云南2注，新疆1注，深圳6注，共13注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/11/22/674208.shtml"
+    },
+    {
+      "issue": "2026133",
+      "drawDate": "2026-11-19",
+      "reds": [
+        7,
+        10,
+        11,
+        14,
+        21,
+        26
+      ],
+      "blue": 13,
+      "sales": 404226736,
+      "pool": 1180114197,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 17,
+          "amount": 5882352
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 140,
+          "amount": 152892
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1841,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 96282,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1744620,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 14045153,
+          "amount": 5
+        }
+      ],
+      "content": "山西1注，浙江1注，江西1注，山东1注，湖北10注，广西1注，四川1注，深圳1注，共17注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/11/19/673989.shtml"
+    },
+    {
+      "issue": "2026132",
+      "drawDate": "2026-11-17",
+      "reds": [
+        5,
+        9,
+        13,
+        17,
+        18,
+        21
+      ],
+      "blue": 11,
+      "sales": 402998740,
+      "pool": 1215899380,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 11,
+          "amount": 6848394
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 192,
+          "amount": 132372
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1939,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 94732,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1731750,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 10745356,
+          "amount": 5
+        }
+      ],
+      "content": "北京1注，河北1注，吉林1注，山东2注，重庆1注，河南2注，云南1注，宁夏1注，新疆1注，共11注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/11/17/673575.shtml"
+    },
+    {
+      "issue": "2026131",
+      "drawDate": "2026-11-15",
+      "reds": [
+        1,
+        10,
+        19,
+        26,
+        31,
+        33
+      ],
+      "blue": 15,
+      "sales": 438881432,
+      "pool": 1214985444,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 4,
+          "amount": 10000000
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 97,
+          "amount": 335881
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1329,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 71126,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1411574,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 10480351,
+          "amount": 5
+        }
+      ],
+      "content": "广东1注，广西1注，宁夏2注，共4注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/11/15/673261.shtml"
+    },
+    {
+      "issue": "2026130",
+      "drawDate": "2026-11-12",
+      "reds": [
+        1,
+        2,
+        6,
+        16,
+        20,
+        28
+      ],
+      "blue": 2,
+      "sales": 415319170,
+      "pool": 1157243790,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 9,
+          "amount": 7754218
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 160,
+          "amount": 193655
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1334,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 68674,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1342591,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 9680771,
+          "amount": 5
+        }
+      ],
+      "content": "山西1注，内蒙古1注，浙江2注，山东2注，广西2注，四川1注，共9注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/11/12/673142.shtml"
+    },
+    {
+      "issue": "2026129",
+      "drawDate": "2026-11-10",
+      "reds": [
+        3,
+        9,
+        16,
+        20,
+        25,
+        30
+      ],
+      "blue": 5,
+      "sales": 409899552,
+      "pool": 1134076885,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 47,
+          "amount": 2127659
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 304,
+          "amount": 65451
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 2949,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 119892,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1880589,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 13926103,
+          "amount": 5
+        }
+      ],
+      "content": "河北1注，辽宁2注，吉林1注，江苏2注，浙江1注，安徽1注，江西1注，山东7注，重庆3注，河南2注，湖北1注，湖南2注，广东1注，四川10注，云南1注，陕西6注，宁夏1注，新疆2注，深圳2注，共47注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/11/10/672828.shtml"
+    },
+    {
+      "issue": "2026128",
+      "drawDate": "2026-11-08",
+      "reds": [
+        5,
+        6,
+        10,
+        25,
+        27,
+        30
+      ],
+      "blue": 11,
+      "sales": 442016354,
+      "pool": 1174385127,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 4,
+          "amount": 10000000
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 161,
+          "amount": 175266
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1912,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 98729,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1792725,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 12061517,
+          "amount": 5
+        }
+      ],
+      "content": "福建1注，陕西2注，甘肃1注，共4注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/11/08/672514.shtml"
+    },
+    {
+      "issue": "2026127",
+      "drawDate": "2026-11-05",
+      "reds": [
+        13,
+        14,
+        19,
+        25,
+        29,
+        32
+      ],
+      "blue": 12,
+      "sales": 346422846,
+      "pool": 1129731594,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 3,
+          "amount": 10000000
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 79,
+          "amount": 360377
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 812,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 46987,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 993523,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 6819834,
+          "amount": 5
+        }
+      ],
+      "content": "天津1注，河北1注，上海1注，共3注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/11/05/672295.shtml"
+    },
+    {
+      "issue": "2026126",
+      "drawDate": "2026-11-03",
+      "reds": [
+        9,
+        10,
+        13,
+        22,
+        29,
+        32
+      ],
+      "blue": 12,
+      "sales": 342910496,
+      "pool": 1074322050,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 5,
+          "amount": 9014860
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 159,
+          "amount": 157816
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1412,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 61720,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1272146,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 7670635,
+          "amount": 5
+        }
+      ],
+      "content": "辽宁1注，河南2注，广东1注，深圳1注，共5注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/11/03/671981.shtml"
+    },
+    {
+      "issue": "2026125",
+      "drawDate": "2026-11-01",
+      "reds": [
+        4,
+        6,
+        10,
+        15,
+        26,
+        27
+      ],
+      "blue": 11,
+      "sales": 374042920,
+      "pool": 1044117721,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 16,
+          "amount": 6100438
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 187,
+          "amount": 117693
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1837,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 88040,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1579781,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 11265828,
+          "amount": 5
+        }
+      ],
+      "content": "北京1注，山西5注，安徽1注，山东1注，广东3注，广西2注，四川2注，云南1注，共16注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/11/01/671667.shtml"
+    },
+    {
+      "issue": "2026124",
+      "drawDate": "2026-10-29",
+      "reds": [
+        3,
+        11,
+        17,
+        22,
+        23,
+        29
+      ],
+      "blue": 9,
+      "sales": 346568144,
+      "pool": 1075698427,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 8,
+          "amount": 6656899
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 220,
+          "amount": 75313
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 2510,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 117401,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1632235,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 11241969,
+          "amount": 5
+        }
+      ],
+      "content": "江苏1注，山东2注，广东1注，广西2注，四川1注，西藏1注，共8注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/10/29/671548.shtml"
+    },
+    {
+      "issue": "2026123",
+      "drawDate": "2026-10-27",
+      "reds": [
+        4,
+        5,
+        20,
+        21,
+        26,
+        30
+      ],
+      "blue": 12,
+      "sales": 334118378,
+      "pool": 1079246630,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 5,
+          "amount": 8447916
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 96,
+          "amount": 224473
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1199,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 64996,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1189606,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 9805566,
+          "amount": 5
+        }
+      ],
+      "content": "辽宁1注，黑龙江1注，福建1注，湖南1注，陕西1注，共5注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/10/27/671234.shtml"
+    },
+    {
+      "issue": "2026122",
+      "drawDate": "2026-10-25",
+      "reds": [
+        1,
+        2,
+        4,
+        17,
+        19,
+        30
+      ],
+      "blue": 9,
+      "sales": 364308228,
+      "pool": 1056837777,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 7,
+          "amount": 6823202
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 115,
+          "amount": 138721
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1671,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 79457,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1435299,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 15888308,
+          "amount": 5
+        }
+      ],
+      "content": "河北2注，内蒙古1注，上海1注，安徽1注，贵州1注，宁夏1注，共7注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/10/25/670920.shtml"
+    },
+    {
+      "issue": "2026121",
+      "drawDate": "2026-10-22",
+      "reds": [
+        2,
+        7,
+        20,
+        24,
+        26,
+        30
+      ],
+      "blue": 2,
+      "sales": 336574558,
+      "pool": 1056741122,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 6,
+          "amount": 8113808
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 72,
+          "amount": 324355
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 988,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 59814,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1181812,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 8952469,
+          "amount": 5
+        }
+      ],
+      "content": "北京1注，辽宁1注，上海2注，河南1注，四川1注，共6注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/10/22/670801.shtml"
+    },
+    {
+      "issue": "2026120",
+      "drawDate": "2026-10-20",
+      "reds": [
+        13,
+        14,
+        16,
+        18,
+        20,
+        31
+      ],
+      "blue": 3,
+      "sales": 332731798,
+      "pool": 1035363275,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 9,
+          "amount": 7232345
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 73,
+          "amount": 344025
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 854,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 46863,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 941133,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 8247425,
+          "amount": 5
+        }
+      ],
+      "content": "内蒙古7注，上海1注，安徽1注，共9注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/10/20/670487.shtml"
+    },
+    {
+      "issue": "2026119",
+      "drawDate": "2026-10-18",
+      "reds": [
+        12,
+        22,
+        23,
+        25,
+        27,
+        30
+      ],
+      "blue": 4,
+      "sales": 364378528,
+      "pool": 1025112736,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 2,
+          "amount": 10000000
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 61,
+          "amount": 472442
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 861,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 49227,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1079493,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 8009222,
+          "amount": 5
+        }
+      ],
+      "content": "内蒙古1注，湖南1注，共2注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/10/18/670173.shtml"
+    },
+    {
+      "issue": "2026118",
+      "drawDate": "2026-10-15",
+      "reds": [
+        5,
+        21,
+        22,
+        23,
+        28,
+        31
+      ],
+      "blue": 14,
+      "sales": 340890776,
+      "pool": 958655708,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 5,
+          "amount": 8783740
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 80,
+          "amount": 295604
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1093,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 55355,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1114188,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 9390219,
+          "amount": 5
+        }
+      ],
+      "content": "内蒙古1注，上海1注，浙江1注，江西1注，广东1注，共5注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/10/15/670054.shtml"
+    },
+    {
+      "issue": "2026117",
+      "drawDate": "2026-10-13",
+      "reds": [
+        4,
+        11,
+        14,
+        22,
+        26,
+        27
+      ],
+      "blue": 4,
+      "sales": 332237260,
+      "pool": 931629281,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 9,
+          "amount": 6640325
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 151,
+          "amount": 122209
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 2116,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 87197,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1385873,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 10267093,
+          "amount": 5
+        }
+      ],
+      "content": "北京1注，山西1注，江苏2注，山东2注，广西2注，四川1注，共9注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/10/13/669640.shtml"
+    },
+    {
+      "issue": "2026116",
+      "drawDate": "2026-10-11",
+      "reds": [
+        10,
+        19,
+        24,
+        27,
+        28,
+        33
+      ],
+      "blue": 12,
+      "sales": 363128812,
+      "pool": 936031217,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 5,
+          "amount": 8754806
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 64,
+          "amount": 366680
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1480,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 76734,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1331685,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 10191862,
+          "amount": 5
+        }
+      ],
+      "content": "河北1注，黑龙江1注，上海1注，福建1注，江西1注，共5注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/10/11/669426.shtml"
+    },
+    {
+      "issue": "2026115",
+      "drawDate": "2026-10-08",
+      "reds": [
+        4,
+        13,
+        14,
+        18,
+        22,
+        24
+      ],
+      "blue": 3,
+      "sales": 337573290,
+      "pool": 909402631,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 15,
+          "amount": 6031127
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 131,
+          "amount": 147585
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1912,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 80737,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1374142,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 10490302,
+          "amount": 5
+        }
+      ],
+      "content": "河北1注，上海6注，江西1注，山东1注，河南2注，湖北1注，广东1注，广西1注，贵州1注，共15注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/10/08/669107.shtml"
+    },
+    {
+      "issue": "2026114",
+      "drawDate": "2026-10-06",
+      "reds": [
+        7,
+        18,
+        23,
+        24,
+        29,
+        31
+      ],
+      "blue": 10,
+      "sales": 339993172,
+      "pool": 941868611,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 11,
+          "amount": 5775578
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 133,
+          "amount": 80181
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 3496,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 124296,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1763446,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 14191636,
+          "amount": 5
+        }
+      ],
+      "content": "河北1注，吉林1注，江苏1注，山东2注，重庆1注，河南1注，湖北1注，四川1注，云南1注，宁夏1注，共11注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/10/06/668993.shtml"
+    },
+    {
+      "issue": "2026113",
+      "drawDate": "2026-09-29",
+      "reds": [
+        3,
+        4,
+        20,
+        24,
+        29,
+        30
+      ],
+      "blue": 11,
+      "sales": 338536676,
+      "pool": 973407364,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 10,
+          "amount": 6845689
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 165,
+          "amount": 139824
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1366,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 69907,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1304050,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 8495716,
+          "amount": 5
+        }
+      ],
+      "content": "山西1注，辽宁1注，黑龙江1注，浙江2注，安徽2注，福建1注，河南1注，海南1注，共10注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/09/29/668671.shtml"
+    },
+    {
+      "issue": "2026112",
+      "drawDate": "2026-09-27",
+      "reds": [
+        1,
+        4,
+        11,
+        12,
+        17,
+        29
+      ],
+      "blue": 11,
+      "sales": 351384920,
+      "pool": 972650894,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 6,
+          "amount": 7218903
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 123,
+          "amount": 135299
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 2295,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 99367,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1598735,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 12573150,
+          "amount": 5
+        }
+      ],
+      "content": "辽宁1注，上海1注，浙江1注，山东1注，河南1注，青海1注，共6注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/09/27/668457.shtml"
+    },
+    {
+      "issue": "2026111",
+      "drawDate": "2026-09-24",
+      "reds": [
+        6,
+        7,
+        14,
+        22,
+        31,
+        32
+      ],
+      "blue": 5,
+      "sales": 325191464,
+      "pool": 966038984,
+      "prizeLevels": [
+        {
+          "tier": 1,
+          "name": "一等奖",
+          "winners": 2,
+          "amount": 10000000
+        },
+        {
+          "tier": 2,
+          "name": "二等奖",
+          "winners": 102,
+          "amount": 179971
+        },
+        {
+          "tier": 3,
+          "name": "三等奖",
+          "winners": 1478,
+          "amount": 3000
+        },
+        {
+          "tier": 4,
+          "name": "四等奖",
+          "winners": 72443,
+          "amount": 200
+        },
+        {
+          "tier": 5,
+          "name": "五等奖",
+          "winners": 1305871,
+          "amount": 10
+        },
+        {
+          "tier": 6,
+          "name": "六等奖",
+          "winners": 10786859,
+          "amount": 5
+        }
+      ],
+      "content": "福建1注，四川1注，共2注。",
+      "detailsLink": "https://www.cwl.gov.cn/c/2026/09/24/668438.shtml"
+    }
+  ]
+}

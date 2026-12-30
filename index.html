@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <title>6+1 · 双色球拍照记账与自动对奖</title>
+    <meta name="description" content="6+1：拍下双色球彩票，自动识别期号和号码并归档；开奖后自动核对中奖情况。照片只在本机识别，不上传。" />
+    <meta name="theme-color" content="#f5f0e5" />
+    <meta name="color-scheme" content="light" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="6+1" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+    <link rel="preload" href="./fonts/ZCOOLXiaoWei-Regular.ttf" as="font" type="font/ttf" crossorigin />
+    <style>
+      html { background: #efe8db; }
+      body { margin: 0; }
+      #boot { min-height: 100vh; display: grid; place-items: center; color: #1f1d1a; font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+      #boot .boot-mark { width: 56px; height: 56px; border-radius: 50%; background: radial-gradient(circle at 32% 28%, #f37a6e, #cf443b 62%, #9d2e28); box-shadow: inset -4px -6px 10px rgba(0,0,0,.18); display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 22px; margin: 0 auto 14px; }
+      #boot p { margin: 0; font-size: 14px; color: #766f64; text-align: center; letter-spacing: .08em; }
+    </style>
+  </head>
+  <body>
+    <div id="root"><div id="boot"><div><div class="boot-mark">票</div><p>6+1 正在整理票夹…</p></div></div></div>
+    <noscript>6+1 需要启用 JavaScript 才能拍照识别与核对开奖结果。</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

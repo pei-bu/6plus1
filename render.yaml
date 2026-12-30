@@ -1,0 +1,15 @@
+# Render Blueprint：固定 HTTPS 的 6+1 PWA。
+# 在 Render Dashboard 选择 New → Blueprint，并连接包含本文件的 Git 仓库即可。
+services:
+  - type: web
+    name: qiupiaojia-6plus1
+    runtime: node
+    plan: free
+    region: singapore
+    branch: main
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0

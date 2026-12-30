@@ -1,0 +1,8 @@
+{
+  "modelVersion": "6.1.1",
+  "name": "qiupiaojia-harmony",
+  "version": "1.0.0",
+  "description": "6+1：双色球拍照记账与自动对奖（HarmonyOS ArkWeb 容器）",
+  "dependencies": {},
+  "devDependencies": {}
+}

@@ -1,0 +1,12 @@
+node_modules
+dist
+release
+docs
+tests
+android
+ios
+harmony
+server/.cache
+.ocr-cache
+*.log
+.git

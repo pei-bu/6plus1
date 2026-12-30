@@ -1,0 +1,7 @@
+{
+  "modelVersion": "6.1.1",
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "6+1 主模块：ArkWeb 容器、原生开奖数据桥与相机权限",
+  "dependencies": {}
+}

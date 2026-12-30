@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "6+1：双色球拍照记账与自动对奖"
+    },
+    {
+      "name": "ability_desc",
+      "value": "拍下双色球彩票，识别期号与号码并存进本机票夹；开奖后自动核对中奖情况。"
+    },
+    {
+      "name": "ability_label",
+      "value": "6+1"
+    },
+    {
+      "name": "permission_camera_reason",
+      "value": "用于拍摄双色球彩票并识别票面号码；照片只在本机处理。"
+    }
+  ]
+}

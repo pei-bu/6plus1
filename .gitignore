@@ -1,0 +1,26 @@
+node_modules/
+dist/
+release/
+.ocr-cache/
+server/.cache/
+*.log
+
+# Android build outputs / local machine config
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
+android/local.properties
+
+# HarmonyOS build outputs / IDE config
+harmony/.hvigor/
+harmony/build/
+harmony/entry/build/
+harmony/oh_modules/
+harmony/local.properties
+harmony/.idea/
+
+# iOS dependencies
+ios/App/Pods/
+ios/App/App/public/
+.DS_Store
